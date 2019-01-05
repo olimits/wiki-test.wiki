@@ -11,3 +11,4 @@ bar
 ### Test header 
 foo  
 bar  
+skip to [Test-page]('https://github.com/olimits/wiki-test/wiki/Test-page')
